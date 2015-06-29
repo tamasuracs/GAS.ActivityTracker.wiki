@@ -7,7 +7,7 @@ Workout duration and distance is registered this way:
 
 
 
-
+<br><br><br><br>
 These kind of reports can be generated:
 ![](https://dl.dropboxusercontent.com/u/16561369/GitHub/Repos/GAS.Activity/App_Reports.JPG)
 
