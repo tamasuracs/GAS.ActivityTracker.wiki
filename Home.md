@@ -5,13 +5,13 @@ Workout duration and distance is registered in the Short description of a calend
 
 <Swim/Bike/Run/...> <duration> <distance>
 
-![](https://dl.dropboxusercontent.com/u/16561369/GitHub/Repos/GAS.Activity/GCalendar_SportActivities.JPG)
+![](https://dl.dropboxusercontent.com/u/16561369/Static/GitHub/Repos/GAS.Activity/GCalendar_SportActivities.JPG)
 
 <br>
 <br>
 <br>
 <br>
 These kind of reports can be generated:
-![](https://dl.dropboxusercontent.com/u/16561369/GitHub/Repos/GAS.Activity/App_Reports.JPG)
+![](https://dl.dropboxusercontent.com/u/16561369/Static/GitHub/Repos/GAS.Activity/App_Reports.JPG)
 
 
